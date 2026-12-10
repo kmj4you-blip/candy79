@@ -14,7 +14,11 @@
   /* 사이드바 */
   aside{width:260px;flex-shrink:0;background:#fff;border-right:1px solid var(--line);padding:28px 14px;position:sticky;top:0;height:100vh;overflow-y:auto}
   .me{display:flex;gap:12px;align-items:center;padding:0 8px 22px}
-  .avatar{width:52px;height:52px;border-radius:14px;background:var(--brand);color:#fff;font-weight:900;font-size:20px;display:grid;place-items:center}
+  .avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid #eef0fc}
+  .hero{display:flex;gap:32px;align-items:center}
+  .hero-txt{flex:1;min-width:0}
+  .hero-photo{width:220px;height:260px;flex-shrink:0;border-radius:20px;object-fit:cover;object-position:center 20%;border:4px solid rgba(255,255,255,.85);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+  @media (max-width:820px){.hero{flex-direction:column-reverse;align-items:flex-start}.hero-photo{width:150px;height:170px}}
   .me b{display:block;font-size:19px}.me span{font-size:13px;color:var(--muted)}
   nav ul{list-style:none;display:flex;flex-direction:column;gap:4px}
   nav a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;font-size:15.5px;color:var(--ink2);text-decoration:none;min-height:46px}
@@ -133,7 +137,7 @@
 <body>
 <div class="app">
 <aside>
-  <div class="me"><div class="avatar">김</div><div><b>김미지</b><span>SW·AI 전문 강사</span></div></div>
+  <div class="me"><img class="avatar" src="images/profile.jpg" alt="김미지 강사 프로필 사진"><div><b>김미지</b><span>SW·AI 전문 강사</span></div></div>
   <nav aria-label="포트폴리오 메뉴"><ul id="menu"></ul></nav>
   <div class="side-contact">✉ kmj4you@naver.com<br>📞 010-5641-1000<br>📍 창원 · 경남·울산권 출강</div>
 </aside>
@@ -141,12 +145,15 @@
 
 <section id="dashboard" data-title="대시보드" data-ic="🏠">
   <div class="hero">
+   <div class="hero-txt">
     <div class="box"><b>체험으로 배우고, 스스로 해결하며 성장하는 SW·AI 교육</b><div>Coding · Robotics · Generative AI · Digital Tutoring · Career Education</div></div>
     <h1>김미지 | SW·AI 전문 강사 포트폴리오</h1>
     <div class="sub">디지털튜터 · 자유학기제 코딩 강사 | 초·중·고 SW·AI 교육 6년 차</div>
     <div class="quote">"체험 중심 코딩부터 생성형 AI 실습까지, 배움의 즐거움을 전하는 SW·AI 전문 강사 김미지입니다."</div>
     <div class="chips"><span class="chip">생성형 AI</span><span class="chip">엔트리 블록코딩</span><span class="chip">AI 로봇</span><span class="chip">아두이노</span><span class="chip">자율주행</span><span class="chip">디지털튜터</span><span class="chip">문제해결 교수법</span></div>
     <div class="info"><span>📍 경상남도 창원시 마산합포구 (경남·울산권 출강)</span><a href="mailto:kmj4you@naver.com">✉ kmj4you@naver.com</a><a href="tel:01056411000">📞 010-5641-1000</a></div>
+   </div>
+    <img class="hero-photo" src="images/profile.jpg" alt="김미지 강사 프로필 사진">
   </div>
   <div class="grid">
     <button class="card kpi c3" data-go="career"><div class="label">SW·AI 교육 경력</div><div class="val">6<small>년+</small></div><div class="note">2020.07 새미래교육부터</div><div class="go">경력 타임라인 보기 →</div></button>
