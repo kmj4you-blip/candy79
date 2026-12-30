@@ -158,10 +158,10 @@
   <div class="grid">
     <button class="card kpi c3" data-go="career"><div class="label">SW·AI 교육 경력</div><div class="val">6<small>년+</small></div><div class="note">2020.07 새미래교육부터</div><div class="go">경력 타임라인 보기 →</div></button>
     <button class="card kpi c3" data-go="orgs"><div class="label">출강 학교·기관</div><div class="val" id="kOrgs">13<small>곳</small></div><div class="note">학교 7 · 기관 6</div><div class="go">교육·협업 기관 보기 →</div></button>
-    <button class="card kpi c3" data-go="certs"><div class="label">자격·전문 교육</div><div class="val" id="kCerts">11<small>건</small></div><div class="note">2026년에만 4건 취득·이수</div><div class="go">자격·학력 보기 →</div></button>
+    <button class="card kpi c3" data-go="certs"><div class="label">자격·전문 교육</div><div class="val" id="kCerts">12<small>건</small></div><div class="note">2026년에만 5건 취득·이수</div><div class="go">자격·학력 보기 →</div></button>
     <button class="card kpi c3" data-go="career"><div class="label">현재 진행 중인 강의</div><div class="val" id="kNow">4<small>곳</small></div><div class="note">초·중·고 전 학교급 수업</div><div class="go">진행 중 강의 보기 →</div></button>
     <div class="card c7"><h3>연도별 자격·전문 교육 <span>막대에 마우스를 올려 보세요</span></h3><svg id="yearBar" role="img" aria-label="연도별 자격·전문 교육 취득 건수" width="100%"></svg></div>
-    <div class="card c5"><h3>분야별 자격 구성 <span>총 11건</span></h3><div id="fieldBars"></div>
+    <div class="card c5"><h3>분야별 자격 구성 <span>총 12건</span></h3><div id="fieldBars"></div>
       <h3 style="margin-top:18px">지금 진행 중인 강의</h3><div id="nowList" style="font-size:13.5px;display:flex;flex-direction:column;gap:6px"></div></div>
   </div>
 </section>
@@ -177,6 +177,7 @@
     </div>
     <div class="card c5"><h3>주요 성과</h3>
       <ul class="ach">
+        <li><b>2026.12</b><span>청소년지도사 2급 최종 합격</span></li>
         <li><b>2026.12</b><span>디지털튜터 성과공유회 강사 대표 소감 발표</span></li>
         <li><b>2026.11</b><span>2026 디지털튜터 양성과정(현직 경상권 II) 이수 — 한국과학창의재단</span></li>
         <li><b>2026.11</b><span>AI 시대 문제해결능력 키우는 대표 교수법(SW·AI 교육강사) 이수 — (주)안랩</span></li>
@@ -300,6 +301,7 @@ const CAREER = [
 ];
 
 const CERTS = [
+  {name:"청소년지도사 2급 (최종 합격)", field:"교육·진로", by:"한국산업인력공단(시행)", date:"2026.12", isNew:true},
   {name:"AI 시대 문제해결능력 키우는 대표 교수법 (SW·AI 교육강사)", field:"AI·SW", by:"(주)안랩", date:"2026.11", isNew:true},
   {name:"2026 디지털튜터 양성과정 (현직 경상권 II)", field:"교육·진로", by:"한국과학창의재단", date:"2026.11", isNew:true},
   {name:"생성형AI활용지도사", field:"AI·SW", by:"모두사회적협동조합", date:"2026.01"},
