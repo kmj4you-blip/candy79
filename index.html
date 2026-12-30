@@ -88,6 +88,12 @@
   .p{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
   .p .org{font-size:12px;font-weight:700;color:var(--ink2)}
   .p h4{font-size:16px;margin:3px 0 5px}
+  #portfolio .p{display:flex;flex-direction:column}
+  #portfolio .p p{flex:1}
+  .tries{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .try{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;background:var(--brand);color:#fff;font-size:13px;font-weight:700;text-decoration:none}
+  .try:hover{filter:brightness(1.1)}
+  .try.soon{background:var(--grid);color:var(--muted);font-weight:600}
   .p p{font-size:13.5px;color:var(--ink2)}
   .tools{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
   .tools span{font-size:11.5px;background:var(--bg);border-radius:5px;padding:1px 7px;color:var(--ink2)}
@@ -244,17 +250,17 @@
 </section>
 
 <section id="portfolio" data-title="포트폴리오" data-ic="🗂️">
-  <div class="sec-h"><h2>포트폴리오</h2><span>수업을 위해 직접 만든 교육 콘텐츠</span></div>
+  <div class="sec-h"><h2>포트폴리오</h2><span>수업을 위해 직접 만든 교육 콘텐츠 · ▶ 버튼을 누르면 새 창에서 직접 해 볼 수 있어요</span></div>
   <div class="prog">
-    <div class="p"><div class="org">웹게임 · 초등 1~2학년</div><h4>수학 퀴즈 슈팅 게임</h4><p>비행기 슈팅과 문제 풀이를 결합한 게임 (10 만들기, 구구단 2~6단)</p></div>
-    <div class="p"><div class="org">웹게임 · 초등 5학년</div><h4>개인정보·저작권 퀴즈 게임</h4><p>실과 수업 마무리용 퀴즈 슈팅 게임</p></div>
-    <div class="p"><div class="org">엔트리 · 초등 4~6학년</div><h4>방울방울 대모험</h4><p>보글보글 형태의 10단계 레벨업 게임, 학생용 버전 별도 제작</p></div>
-    <div class="p"><div class="org">엔트리 · 초등</div><h4>칠교놀이 게임</h4><p>강아지부터 토끼까지 7단계, 조각을 맞춰야 넘어가는 퍼즐</p></div>
-    <div class="p"><div class="org">엔트리 · 초등 4학년</div><h4>쉬운 테트리스 (5단계)</h4><p>단계별로 따라 만드는 블록코딩 테트리스 수업</p></div>
-    <div class="p"><div class="org">엔트리 AI · 초등</div><h4>AI 가위바위보 게임</h4><p>기계학습 복습 → 손 모양 학습 → 게임 완성</p></div>
-    <div class="p"><div class="org">수업자료 · 6학년</div><h4>햄스터봇 센서 수업 슬라이드</h4><p>빛·바닥·근접 센서 원리와 단계별 프로그램 안내</p></div>
-    <div class="p"><div class="org">웹앱 · 초등</div><h4>멍냥 다이어리</h4><p>강아지·고양이 캐릭터의 다이어리 겸 용돈기입장 휴대폰 앱</p></div>
-    <div class="p"><div class="org">웹앱 · 학급 수업용</div><h4>학급 공유 보드</h4><p>패들렛형 학급 보드, 반별 보드를 한곳에서 관리</p></div>
+    <div class="p"><div class="org">웹게임 · 초등 1~2학년</div><h4>수학 퀴즈 슈팅 게임</h4><p>비행기 슈팅과 문제 풀이를 결합한 게임 (10 만들기, 구구단 2~6단)</p><div class="tries"><a class="try" href="https://claude.ai/artifact/SkpXo8yB75hxTusv7bwwoL" target="_blank" rel="noopener">▶ 10 만들기</a><a class="try" href="https://claude.ai/artifact/1Mhs2up18phS79ZU8LjQ5k" target="_blank" rel="noopener">▶ 구구단</a></div></div>
+    <div class="p"><div class="org">웹게임 · 초등 5학년</div><h4>개인정보·저작권 퀴즈 게임</h4><p>실과 수업 마무리용 퀴즈 슈팅 게임</p><div class="tries"><a class="try" href="https://claude.ai/artifact/PDFikR9wwJmPH9oNyHrhgn" target="_blank" rel="noopener">▶ 체험하기</a></div></div>
+    <div class="p"><div class="org">엔트리 · 초등 4~6학년</div><h4>방울방울 대모험</h4><p>보글보글 형태의 10단계 레벨업 게임, 학생용 버전 별도 제작</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
+    <div class="p"><div class="org">엔트리 · 초등</div><h4>칠교놀이 게임</h4><p>강아지부터 토끼까지 7단계, 조각을 맞춰야 넘어가는 퍼즐</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
+    <div class="p"><div class="org">엔트리 · 초등 4학년</div><h4>쉬운 테트리스 (5단계)</h4><p>단계별로 따라 만드는 블록코딩 테트리스 수업</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
+    <div class="p"><div class="org">엔트리 AI · 초등</div><h4>AI 가위바위보 게임</h4><p>기계학습 복습 → 손 모양 학습 → 게임 완성</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
+    <div class="p"><div class="org">수업자료 · 6학년</div><h4>햄스터봇 센서 수업 슬라이드</h4><p>빛·바닥·근접 센서 원리와 단계별 프로그램 안내</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
+    <div class="p"><div class="org">웹앱 · 초등</div><h4>멍냥 다이어리</h4><p>강아지·고양이 캐릭터의 다이어리 겸 용돈기입장 휴대폰 앱</p><div class="tries"><a class="try" href="https://claude.ai/artifact/DStmkZ2JyavGTTMaauwWFM" target="_blank" rel="noopener">▶ 체험하기</a></div></div>
+    <div class="p"><div class="org">웹앱 · 학급 수업용</div><h4>학급 공유 보드</h4><p>패들렛형 학급 보드, 반별 보드를 한곳에서 관리</p><div class="tries"><span class="try soon">체험 링크 준비 중</span></div></div>
   </div>
 </section>
 
